@@ -1,0 +1,9 @@
+- Title
+- publisher
+- creator/game dev (wherever applicable) (may include multiple names)
+- dragon art by?
+- do they cite source or not
+- website (steam probably)
+- Original release date
+- Reliability assessment
+- Relevant quotation or paraphrase
