@@ -1,0 +1,11 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "publication_date": "text",
+    "Source Type": "text",
+    "References": "multitext",
+    "ISBN": "multitext"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-dark": true,
+  "anuppuccin-theme-settings-extended@@catppuccin-theme-dark-extended": "ctp-rosepine-dark",
+  "anuppuccin-theme-settings-extended@@catppuccin-theme-extended": "ctp-gruvbox-light",
+  "anuppuccin-theme-settings-extended@@anp-theme-ext-light": true,
+  "supercharged-links@@eba7-f16b-color": "#000000",
+  "supercharged-links@@c-eba7-f16b-use-background": true,
+  "supercharged-links@@eba7-f16b-background-color": "#10EC2F",
+  "anuppuccin-theme-settings@@anp-alt-rainbow-style": "anp-full-rainbow-color-toggle",
+  "anuppuccin-theme-settings@@anp-translucency-opacity": 0.15
+}

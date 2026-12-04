@@ -1,0 +1,9 @@
+{
+  "showRibbon": true,
+  "cssTheme": "AnuPpuccin",
+  "theme": "obsidian",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "extended-colorschemes"
+  ]
+}
